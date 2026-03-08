@@ -1,0 +1,95 @@
+{
+  "policy_name": "Health Add-ons",
+  "policy_type": "Health Insurance Add-on",
+  "provider_name": "Aditya Birla Health Insurance Co. Limited (IRDAI Reg.153)",
+  "coverage_details": [
+    {
+      "benefit_name": "Future Secure",
+      "description": "Covers Non-Medical Expenses, Sum Insured Inflation Protector, and No Claim Bonus protector.",
+      "conditions": "Subject to terms, conditions, and exclusions of the policy and Base Policy. Sum Insured and sub-limits as specified in the Policy Schedule / Product Benefit Table.",
+      "sub_benefits": [
+        "Non-Medical Expense waiver: Covers cost of Non-Medical Items listed under Annexure I.",
+        "Sum Insured Inflation Protector: Provides additional increase in Sum Insured under the Base Policy based on Inflation rate.",
+        "No Claim Bonus protector: No Claim Bonus will not be impacted or reduced at renewals if the total claim amount payable in the previous Policy Year under the Base Policy does not exceed 25% of the Sum Insured under the Base Policy."
+      ]
+    },
+    {
+      "benefit_name": "Cancer Hospitalization Booster",
+      "description": "Provides an additional Sum Insured towards Medical Expenses incurred for Hospitalization in case of “Cancer of Specified Severity”.",
+      "conditions": "Benefit utilized only after the Sum Insured under the Base Policy has been completely exhausted. Total amount payable shall not exceed the sum total of the Sum Insured, No Claim Bonus, Super NCB and Cancer Hospitalization Booster. Available only for Insured Person for whom claim for Hospitalization following Cancer of Specified Severity has been accepted. Multiple claims during the Policy year pertaining to cancer treatment under this Add-on cover is payable upto the Sum insured which is available only once during the policy year. Co-payment, if any applicable for Base Policy shall not apply to this add-on cover.",
+      "sub_benefits": [
+        "Reasonable and Customary Charges for Room Rent",
+        "ICU Charges",
+        "Operation theatre expenses",
+        "Medical Practitioner’s fees",
+        "Qualified Nurses’ charges",
+        "Medicines, drugs and other allowable consumables",
+        "Investigative tests or diagnostic procedures",
+        "Anaesthesia, blood, oxygen and blood transfusion charges",
+        "Surgical appliances and prosthetic devices"
+      ]
+    },
+    {
+      "benefit_name": "Pre – hospitalization Medical Expenses",
+      "description": "Covers Pre-hospitalization Medical Expenses incurred in respect of an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "Claim accepted for In-patient Hospitalization or Day Care Treatment under Section 2. Cancer Hospitalization Booster for the same Illness/Injury.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Post – hospitalization Medical Expenses",
+      "description": "Covers Post-hospitalization Medical Expenses incurred following an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "Claim accepted for In-patient Hospitalization under Section 2 (Cancer Hospitalisation Booster) for the same Illness/Injury.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Day Care Treatment",
+      "description": "Covers the Medical Expenses incurred on the Insured Person’s Day Care Treatment during the Policy Period following an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "The Day Care Treatment is Medically Necessary Treatment and follows the written advice of a Medical Practitioner; The treatment(s) covered under this benefit shall be limited to treatment of Cancer on Day care basis only.",
+      "sub_benefits": []
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "Cancer of Specified Severity",
+      "description": "Exclusions related to tumors and cancers",
+      "details": "All tumors histologically described as carcinoma in situ, benign, pre-malignant, borderline malignant, low malignant potential, neoplasm of unknown behavior, or non-invasive. Any non-melanoma skin carcinoma unless there is evidence of metastases to lymph nodes or beyond; Malignant melanoma that has not caused invasion beyond the epidermis; All tumors of the prostate unless histologically classified as having a Gleason score greater than 6 or having progressed to at least clinical TNM classification T2N0M0; All Thyroid cancers histologically classified as T1N0M0 (TNM Classification) or below; Chronic lymphocytic leukemia less than RAI stage 3; Non-invasive papillary cancer of the bladder histologically describe"
+    },
+    {
+      "category": "Hazardous or adventurous sports",
+      "description": "Injury sustained while participating in hazardous or adventurous sports",
+      "details": "Sport or activity, which is potentially dangerous to the Insured Person. This activity consists of speed, height and elevated level of physical exhaustion combined with highly specialized gear or spectacular stunts and such sport/activity includes without limitation stunt activities, adventure racing, base jumping, biathlon, big game hunting, black water rafting, BMX stunt/obstacle riding, bobsleighing/using skeletons, bouldering, boxing, canyoning, cavin/pot holing, cave tubing, rock climbing/trekking/mountaineering, cycle racing, cyclo cross, drag racing, endurance testing, hand gliding, harness racing, hell skiing, high diving (above 5 meters), hunting, ice hockey, ice speedway, jousting, judo, karate, kendo, lugging, risky manual labour, marathon running, martial arts, micro-lighting, modern pentathlon, motor cycle racing, motor rallying, parachuting, paragliding/parapenting, piloting aircraft, polo, power lifting, power boat racing, quad biking, river boarding, scuba diving, river bugging, rodeo, roller hockey, rugby, ski acrobatics, ski doo riding, ski jumping, ski racing, sky diving, small bore target shooting, speed trials/ time trials, triathlon, water ski jumping, weight lifting or wrestling any type."
+    },
+    {
+      "category": "Others",
+      "description": "Other exclusions",
+      "details": "Treatment for intentional self-injury (whether arising from a mental disorder or otherwise), suicide or attempted suicide; Use, misuse, or abuse of alcohol, intoxicating drugs or hallucinogens; Treatment for obesity or weight control; Cosmetic or plastic surgery unless necessary as a part of medically necessary treatment to correct damage caused by an Illness or Injury for which benefits are otherwise payable under this Policy; Treatment for correction of eyesight, including refractive error, whether through the use of lenses, spectacles, or surgical procedures; Dental treatment or surgery of any kind unless necessitated by an Injury and which requires Hospitalization; War, invasion, act of foreign enemies, hostilities (whether war be declared or not), civil war, commotion, unrest, rebellion, revolution, insurrection, conspiracy, mutiny, military or usurped power, seizure, capture, arrests, restraints and detainment of all kinds; Nuclear weapons/materials, chemical, biological, or radioactive contamination; Participation in any naval, military, air force, or paramilitary operation; Treatment relating to pregnancy (including voluntary termination), miscarriage or childbirth, maternity/child care, infertility, assisted conception or sterilization; Any treatment or surgery for change of sex or gender reassignment; Treatment for any mental disorder, psychiatric or psychological condition, neurodegenerative disorders; Genetic disorders and stem cell implantation/surgery; Conditions for which specific waiting periods apply as specified in the Base Policy; Any investigation or treatment that is not Medically Necessary; Expenses related to donor screening, or any treatment to the donor during or after organ donation; Treatment taken outside India; Experimental, investigational or unproven treatment; Services provided by a family member; Venereal disease, sexually transmitted disease or illness; HIV (Human Immunodeficiency Virus) and/or any HIV related illness including AIDS (Acquired Immune Deficiency Syndrome) and/or any mutant derivative or variation thereof howsoever caused; Treatment arising from or traceable to participation in any criminal or unlawful act; Naturopathy treatment; Non-allopathic treatment; External medical equipment unless required intra-operatively; Vaccination or inoculation, unless it is part of post-bite treatment; Massages of any kind; Admission primarily for diagnostic purposes; Treatment for learning disabilities; Sleep disorders; Circumcision unless necessary for treatment of an Illness or Injury; Charges incurred primarily for administrative reasons; Rest cure, sanatorium treatment, or rehabilitation measures; Treatment for diseases for which a mass community screening program is being conducted by the Government; Treatment provided by unqualified medical practitioner or any person who is not a Medical Practitioner; Treatment taken under Outpatient Department (OPD); Domiciliary Hospitalization; Medical Expenses incurred for treating any condition other than Cancer of Specified Severity under Cancer Hospitalization Booster"
+    }
+  ],
+  "claim_process": {
+    "intimation": {
+      "timeline": "As set out in Base Policy",
+      "methods": [],
+      "contact_numbers": [],
+      "email_addresses": []
+    },
+    "documents_required": [
+      "As set out in Base Policy"
+    ],
+    "settlement_timeline": "As set out in Base Policy",
+    "special_procedures": "All claims must be made in accordance with the procedure set out in Base Policy unless otherwise stated and covered in Section III of these policy terms and conditions."
+  },
+  "contact_info": {
+    "customer_care": "1800 270 7000",
+    "toll_free": "1800 270 7000",
+    "email": "care.healthinsurance@adityabirlacapital.com",
+    "website": "adityabirlahealthinsurance.com",
+    "address": "9th Floor, Tower 1, One World Centre, Jupiter Mills Compound, 841, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013.",
+    "grievance_contact": null
+  },
+  "waiting_periods": [],
+  "sum_insured": "i) For an Individual Policy, the amount specified in the Policy Schedule against an Insured Person which is Our maximum, total and cumulative liability for any and all claims arising during a Policy Year in respect of that Insured Person. ii) For a Family Floater Policy, the amount specified in the Policy Schedule which is Our maximum, total and cumulative liability for any and all claims arising during a Policy Year in respect of any and all Insured Persons.",
+  "premium_details": "The Policy may be renewed by mutual consent and in such event the Renewal premium should be paid to Us on or before the date of expiry of the Policy and in no case later than the Grace Period of 30 days from the expiry of the Policy.",
+  "source_file": "sample_cleaned.txt",
+  "generated_by": "Gemini API",
+  "extraction_date": "1761733021.1010594"
+}

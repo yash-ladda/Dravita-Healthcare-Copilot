@@ -1,0 +1,341 @@
+{
+  "policy_name": "Acko Personal Health Policy",
+  "policy_type": "Health Insurance",
+  "provider_name": "Acko General Insurance Limited (IRDAI Reg No: 157)",
+  "coverage_details": [
+    {
+      "benefit_name": "In-patient Hospitalization",
+      "description": "Covers medical expenses for hospitalization exceeding 24 hours.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Room Rent /ICU",
+      "description": "Covers room rent and ICU charges as per policy limits.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Day Care Treatment",
+      "description": "Covers medical expenses for day care treatments.",
+      "conditions": "Undertaken under General or Local Anaesthesia in a hospital/Day Care Centre in less than 24 hrs. because of technological advancement, and Which would have otherwise required hospitalization of more than 24 hours. Treatment normally taken on an out-patient basis is not included in the scope of this definition.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Pre or Post Hospitalization Medical Expenses",
+      "description": "Covers medical expenses incurred before and after hospitalization.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Road Ambulance Limit",
+      "description": "Covers expenses for road ambulance services.",
+      "conditions": "Subject to policy limits.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Domestic Emergency Evacuation Limit",
+      "description": "Covers expenses for domestic emergency evacuation.",
+      "conditions": "Subject to policy limits.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Domiciliary Treatment",
+      "description": "Covers medical treatment taken at home.",
+      "conditions": "the condition of the patient is such that he/she is not in a condition to be removed to a hospital, or the patient takes treatment at home on account of non-availability of room in a hospital.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Organ Donor Expenses",
+      "description": "Covers medical expenses for organ donor.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Second Opinion",
+      "description": "Allows for a second medical opinion.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "AYUSH Treatment",
+      "description": "Covers medical expenses for AYUSH (Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy) treatments.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Modern Treatment",
+      "description": "Covers modern treatments.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Worldwide in-patient hospitalization",
+      "description": "Covers in-patient hospitalization expenses worldwide.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Restore Sum Insured",
+      "description": "Restores the sum insured after it has been exhausted.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "No Claim Bonus Sum Insured",
+      "description": "Increases the sum insured for every claim-free year.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "First Notification of Claim",
+      "description": "Benefit related to the first notification of a claim.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Preferred Providers Network",
+      "description": "Access to a network of preferred healthcare providers.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Co-pay",
+      "description": "A cost-sharing requirement where the insured pays a percentage of the admissible claim amount.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Super Top-up",
+      "description": "Provides additional coverage above a certain deductible.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Waiver of non-payable expenses",
+      "description": "Waives certain non-payable expenses.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "All medically necessary hospitalization",
+      "description": "Covers all medically necessary hospitalization expenses.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Reduction in Specific illness waiting Period",
+      "description": "Reduces the waiting period for specific illnesses.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Preventive Health Check-up",
+      "description": "Covers preventive health check-up expenses.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Inflation Protect Sum Insured",
+      "description": "Adjusts the sum insured to account for inflation.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Initial 30 days waiting period waiver",
+      "description": "Waives the initial 30-day waiting period.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Doctor-on-call",
+      "description": "Provides access to a doctor on call.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Family physician",
+      "description": "Provides access to a family physician.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Out-Patient Department (OPD) Medical Services",
+      "description": "Covers OPD medical services.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Access to our Out-Patient Medical Services Network",
+      "description": "Provides access to an outpatient medical services network.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Monthly No Claim Bonus OPD Sum Insured",
+      "description": "Provides a monthly no-claim bonus for OPD expenses.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Daily Hospital Cash",
+      "description": "Provides a daily cash allowance for each day of hospitalization.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Accidental Death or Disability Cover",
+      "description": "Provides coverage in case of accidental death or disability.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Accidental Disability Cover",
+      "description": "Provides coverage in case of accidental disability.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Value Added Services",
+      "description": "Provides additional value-added services.",
+      "conditions": "Subject to policy terms and conditions.",
+      "sub_benefits": []
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "Standard Exclusions",
+      "description": "Pre-Existing Diseases",
+      "details": "Code- Excl01"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Specified disease/procedure waiting period",
+      "details": "Code- Excl02"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "30-day waiting period",
+      "details": "Code- Excl03"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Investigation & Evaluation",
+      "details": "Code- Excl04"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Rest Cure, rehabilitation and respite care",
+      "details": "Code- Excl05"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Obesity/ Weight Control",
+      "details": "Code- Excl06"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Change-of-Gender treatments",
+      "details": "Code- Excl07"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Cosmetic or plastic Surgery",
+      "details": "Code- Excl08"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Excluded Providers",
+      "details": "Code- Excl11"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": null,
+      "details": "Code- Excl13"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": null,
+      "details": "Code- Excl14"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Refractive Error",
+      "details": "Code- Excl15"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Sterility and Infertility",
+      "details": "Code- Excl17"
+    },
+    {
+      "category": "Standard Exclusions",
+      "description": "Maternity",
+      "details": "Code Excl18"
+    },
+    {
+      "category": "Specific Exclusions",
+      "description": "Non-Payable Expenses",
+      "details": null
+    },
+    {
+      "category": "Specific Exclusions",
+      "description": "Permanent Exclusions Set 1 (Can be Waived)",
+      "details": null
+    },
+    {
+      "category": "Specific Exclusions",
+      "description": "Permanent Exclusions Set 2 (Cannot be Waived)",
+      "details": null
+    },
+    {
+      "category": "Specific Exclusions",
+      "description": "Permanent Exclusions for Personal Accident Add-on Benefit",
+      "details": null
+    }
+  ],
+  "claim_process": {
+    "intimation": {
+      "timeline": "As soon as possible",
+      "methods": [
+        "Cashless claims process",
+        "Claim Reimbursement Process"
+      ],
+      "contact_numbers": [],
+      "email_addresses": []
+    },
+    "documents_required": [],
+    "settlement_timeline": null,
+    "special_procedures": null
+  },
+  "contact_info": {
+    "customer_care": "1800 266 2256",
+    "toll_free": "1800 210 4990",
+    "email": "hello@acko.com, grievance@acko.com, grievance.healthseniorcitizen@acko.com, gro@acko.com",
+    "website": "www.acko.com/gi",
+    "address": "Acko General Insurance Limited, 2nd Floor, #36/5, Hustlehub One East, Somasandrapalya, 27th Main Rd, Sector 2, HSR Layout, Bengaluru, Karnataka, 560102",
+    "grievance_contact": "Chief Grievance Officer: gro@acko.com"
+  },
+  "waiting_periods": [
+    {
+      "type": "Pre-Existing Diseases",
+      "duration": null,
+      "conditions": null
+    },
+    {
+      "type": "Specified disease/procedure",
+      "duration": null,
+      "conditions": null
+    },
+    {
+      "type": "Initial",
+      "duration": "30 days",
+      "conditions": null
+    }
+  ],
+  "sum_insured": "The Sum Insured opted under the Policy shall be reduced by the amount payable / paid under the Policy terms and conditions and any covers applicable under the Policy and only the balance shall be available as the Sum Insured for the unexpired Coverage Period or Policy Year, as the case may be.",
+  "premium_details": "Premium as specified in the Schedule. Premium Payment in Instalments is available. Grace Period is available for renewal.",
+  "source_file": "5_Policy_Wordings_7_acko1_cleaned.txt",
+  "generated_by": "Gemini API",
+  "extraction_date": "1761897964.8760014"
+}

@@ -1,0 +1,139 @@
+{
+  "policy_name": "Sarvah Health Insurance",
+  "policy_type": "Health Insurance Plan",
+  "provider_name": "ManipalCigna Health Insurance Company Limited (Formerly known as CignaTTK Health Insurance Company Limited) (IRDAI Reg. No.: 151)",
+  "coverage_details": [
+    {
+      "benefit_name": "Anant Benefit",
+      "description": "Infinite Sum Insured for hospitalization due to Heart conditions, Cancer, Stroke and Organ/Bone Marrow Transplant",
+      "conditions": "For major illnesses",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Tatkal Benefit",
+      "description": "Absolutely Zero Waiting Period",
+      "conditions": "Ensuring you receive the care and coverage you need right from the start.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Gullak Advantage",
+      "description": "Your Gullak balance grows by 100% each year with a guaranteed 10x bonus",
+      "conditions": "Safeguarding you against inﬂation and ensuring your coverage never runs out.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Sarathi",
+      "description": "Waiting period reduced to 30 days from the usual 36 months",
+      "conditions": "Even if you have Pre-Existing diseases such as Asthma, Diabetes, Dyslipidemia, Obesity, Hypertension.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "No Zonal Co-pay",
+      "description": "Get treated in India any city of your choice without any additional ﬁnancial burden.",
+      "conditions": "Your care should never be limited by geography.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Restoration",
+      "description": "Restore your coverage as many times as needed in a policy year for both related and unrelated illnesses",
+      "conditions": "Providing unlimited care for you and your family.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Hospitalization Coverage",
+      "description": "Hospitalization coverage up to `3 Cr",
+      "conditions": "For major illnesses",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Personal Accident Cover",
+      "description": "Accident cover and get a ﬁxed beneﬁt coverage up to `3 Cr",
+      "conditions": "Protect your family with accident cover",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Surplus Benefit",
+      "description": "Receive an extra 100% of your Sum Insured for the ﬁrst claim each policy year",
+      "conditions": "From day one",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Non-Medical Expenses",
+      "description": "Complete coverage for non-medical items and durable medical equipment, including gloves, masks, and more.",
+      "conditions": "When we say complete health insurance policy, we mean it!",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Annual Health Check-up",
+      "description": "Annual health check-up every policy year for insured adults aged 18 years and above",
+      "conditions": "Stay informed and ahead in your health journey.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Early Renewal Discount",
+      "description": "2.5% early renewal discount on your policy renewal",
+      "conditions": null,
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Walking Discount",
+      "description": "Up to 20% discount just by walking to manage your premium",
+      "conditions": null,
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Maternity and Newborn hospitalization expenses",
+      "description": "Maternity and Newborn hospitalization expenses covered",
+      "conditions": null,
+      "sub_benefits": []
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "N/A",
+      "description": "N/A",
+      "details": "N/A"
+    }
+  ],
+  "claim_process": {
+    "intimation": {
+      "timeline": "N/A",
+      "methods": [],
+      "contact_numbers": [],
+      "email_addresses": []
+    },
+    "documents_required": [],
+    "settlement_timeline": "N/A",
+    "special_procedures": "N/A"
+  },
+  "contact_info": {
+    "customer_care": null,
+    "toll_free": "1800-102-4462",
+    "email": null,
+    "website": "www.manipalcigna.com",
+    "address": "401/ 402, 4th Floor, Raheja Titanium, Oﬀ Western Express Highway, Goregaon East, Mumbai – 400 063",
+    "grievance_contact": null
+  },
+  "waiting_periods": [
+    {
+      "type": "Pre-Existing Diseases",
+      "duration": "30 days",
+      "conditions": "With Sarathi benefit for listed PEDs"
+    },
+    {
+      "type": "Standard Waiting Period",
+      "duration": "36 months",
+      "conditions": "Reduced to 30 days with Sarathi for specific PEDs"
+    },
+    {
+      "type": "Tatkal Benefit",
+      "duration": "Zero",
+      "conditions": "With Tatkal benefit"
+    }
+  ],
+  "sum_insured": "Hospitalization coverage up to `3 Cr. Infinite Sum Insured for hospitalization due to Heart conditions, Cancer, Stroke and Organ/Bone Marrow Transplant with Anant Benefit.",
+  "premium_details": "Get 2.5% early renewal discount on your policy renewal and up to 20% discount just by walking",
+  "source_file": "MCHI SARVAH Accordion_cleaned.txt",
+  "generated_by": "Gemini API",
+  "extraction_date": "1761897964.9882329"
+}

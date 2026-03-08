@@ -1,0 +1,314 @@
+{
+  "policy_name": "Star Women Care Insurance Policy",
+  "policy_type": "Health Insurance",
+  "provider_name": "STAR HEALTH AND ALLIED INSURANCE COMPANY LIMITED (IRDAI Regn. No. : 129)",
+  "coverage_details": [
+    {
+      "benefit_name": "Room, Boarding, Nursing Expenses",
+      "description": "All inclusive as provided by the Hospital / Nursing Home as per the limits given below. Expenses relating to Associated Medical Expenses will be considered in proportion to the eligible room rent/room category stated in the policy schedule or actuals whichever is less. Proportionate deductions are not applied in respect of the hospitals which do not follow differential billing or for those expenses in respect of which differential billing is not adopted based on the room category",
+      "conditions": "Limits based on Sum Insured",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Star Mother Cover",
+      "description": "Expenses up to Single Private A/c room for stay of the mother in the hospital provided, Insured child is under treatment In ICU and there is an admissible claim for hospitalization",
+      "conditions": "Insured person is a child age less than 12 years and under treatment in ICU",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Surgeon, Anesthetist, Medical Practitioner, Consultants, Specialist Fees",
+      "description": "Fees for medical professionals",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Anesthesia, Blood, Oxygen, Operation theatre charges, ICU charges, Surgical appliances, Medicines and Drugs, Diagnostic materials and X-ray, Diagnostic imaging modalities, dialysis, chemotherapy, radiotherapy, cost of pacemaker, stent and similar expenses",
+      "description": "Expenses related to medical procedures and supplies",
+      "conditions": "Cost of stent as per the Drug Price Control Order (DPCO) / National Pharmaceuticals Pricing Authority (NPPA) Capping.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "All day care procedures are covered",
+      "description": "Expenses on Hospitalization for a minimum period of 24 hours only are admissible. However this time limit will not apply for the day care treatments / procedures, where treatment is taken in the Hospital / Nursing Home and the Insured is discharged on the same day.",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Coverage for Non-medical Items",
+      "description": "If there is an admissible claim under the policy, then Items as per List I will become payable",
+      "conditions": "Admissible claim under the policy",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Road ambulance expenses",
+      "description": "Subject to an admissible hospitalization claim, road ambulance expenses incurred for transportation of the insured person by private ambulance service to go to hospital when this is needed for medical reasons or for transportation of the insured person by private ambulance service from one hospital to another hospital for better medical treatment or for transportation of the insured person from the hospital where treatment is taken to their place of residence provided the requirement of an ambulance to the residence is certiﬁed by the medical practitioner.",
+      "conditions": "Subject to an admissible hospitalization claim",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Air Ambulance charges",
+      "description": "Up to 10% of the Sum Insured per year is payable",
+      "conditions": "Life threatening emergency health condition/s of the insured person which requires immediate and rapid ambulance transportation to the hospital/medical centre that ground transportation cannot provide. Necessary medical treatment not being available at the location where the Insured Person is situated at the time of Emergency. It is prescribed by a Medical Practitioner and is Medically Necessary; The insured person is in India and the treatment is in India only. Such Air ambulance should have been duly licensed to operate as such by Competent Authorities of the Government/s",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Pre-hospitalization Expenses",
+      "description": "Medical expenses incurred up to 60 days immediately before the insured person is hospitalized.",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Post Hospitalization Expenses",
+      "description": "Medical expenses incurred up to 90 days immediately after the insured person is discharged from the hospital.",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Organ Donor Expenses",
+      "description": "In patient hospitalization expenses incurred for organ transplantation from the Donor to the Recipient Insured Person are payable provided the claim for transplantation is payable. In addition, the expenses incurred by the Donor, (if any) for the complications that necessitate a Redo Surgery / ICU admission will be covered. The coverage limit under this section is over and above the Limit of Coverage and upto the Sum Insured. This additional Sum Insured can be utilized by the Donor and not by the Insured.",
+      "conditions": "Claim for transplantation is payable",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "AYUSH Treatment",
+      "description": "In patient Hospitalization Expenses incurred for treatment of diseases / illness / accidental injuries by system of medicines other than allopathic up to the Sum Insured per year.",
+      "conditions": "Yoga and Naturopathy systems of treatments are excluded from the scope of coverage under AYUSH treatment.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Bariatric Surgery",
+      "description": "Expenses incurred on hospitalization for bariatric surgical procedure and its complications thereof are payable subject to limits mentioned in the table given below, during the policy period. This maximum limit of Rs.2,50,000/- and Rs.5,00,000/- are inclusive of pre-hospitalization and post-hospitalization expenses.",
+      "conditions": "Subject to a waiting period of 24 months from the date of ﬁrst c ommencement of this policy and continuous renewal thereof with the Company. The minimum age of the insured at the time of surgery should be above 18 years. This beneﬁt shall not apply where the surgery is performed for a) Reversible endocrine or other disorders that can cause obesity b) Current drug or alcohol abuse c) Uncontrolled, severe psychiatric illness d) Lack of comprehension of risks, beneﬁts, expected outcome, alternatives and lifestyle c hanges required with bariatric surgery. e) Bariatric surgery performed for Cosmetic reasons. The indication for the procedure should be found appropriate by two qualiﬁed surgeons and t he i nsured person shall obtain prior approval for cashless treatment from the Company. To make a claim, the insured person should satisfy the following criteria as devised by NIH (National Institute of Health) a) The BMI should be greater than 40 or greater than 35 with co-morbidities (like Diabetes, High Blood Pressure etc.) b) The insured person is unable to lose weight through traditional methods like diet and e xercise.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Coverage for Modern Treatment",
+      "description": "Expenses are payable during the policy period for treatment/procedures (either as a day care or as an in-patient) is limited to the amount mentioned in table below",
+      "conditions": "Limits per policy period based on Sum Insured",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Automatic Restoration of Sum Insured",
+      "description": "There shall be automatic restoration of the Sum Insured once by 100%",
+      "conditions": "The automatic restoration shall be immediately upon partial / full utilization of the limit of coverage. Such Restored Sum Insured can be utilized for all claims for subsequent hospitalisation during the policy period. The maximum liability of the Company in a Single claim under a policy year shall not exceed the limit of coverage. The unutilized restored sum insured cannot be carried forward",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Cumulative Bonus",
+      "description": "In respect of a claim free year of Insurance, the insured would be entitled to beneﬁt of bonus of 20% of the expiring Sum Insured from the second year onwards. The maximum allowable bonus shall not exceed 100% of the Sum Insured.",
+      "conditions": "The Cumulative bonus will be calculated on the expiring Sum Insured. If the insured opts to reduce the Sum Insured at the subsequent renewal, the limit of indemnity by way of such Cumulative bonus shall not exceed such reduced sum insured. In the event of a claim resulting in; a. Partial utilization of Sum Insured, such cumulative bonus so granted will not be reduced b. Full utilization of Sum Insured and nil utilization of cumulative bonus accrued, such cumulative bonus so granted will not be reduced c. Full utilization of Sum Insured and partial utilization of cumulative bonus accrued, the cumulative bonus granted on renewal will be the balance cumulative bonus available and will be reduced at the same rate at which it has accrued d. Full utilization of Sum Insured and full utilization of cumulative bonus accrued, the cumulative bonus on renewal will be “nil”",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Shared accommodation",
+      "description": "If the Insured person occupies, a shared accommodation during in-patient hospitalization, then sum of Rs.2,000/- per day subject to a maximum of 7 days(per hospitalization) will be payable for each continuous and completed period of 24 hours of stay in such shared accommodation.",
+      "conditions": "This beneﬁt is payable only if there is an admissible claim for hospitalization under the policy. This beneﬁt will not be applicable where the sanction is on package rates. Insured stay in Intensive Care Unit or High Dependency Units / wards will not be counted for this purpose",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Rehabilitation and Pain Management",
+      "description": "The company will pay the medical expenses for Rehabilitation and Pain Management up to the sub-limit (or) maximum up to 10% of the sum insured whichever is less, per policy year.",
+      "conditions": "Rehabilitation: The company will pay the expenses for rehabilitation, if availed at authorized centres as an In-patient/Out-patient, and if there is an admissible claim for In-patient hospitalization for an injury, disease or illness speciﬁed below; 1. Poly Trauma 2. Head injury 3. Diseases of the spine 4. Stroke. Pain Management treatment: The Company will pay the expenses for the following, if availed at authorized centres as an In-patient/ Day Care treatment",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Assisted Reproduction Treatment",
+      "description": "The Company will reimburse medical expenses incurred on Assisted Reproduction Treatment, where indicated, for sub-fertility",
+      "conditions": "A waiting period of 36 months from the date of ﬁrst inception of this policy with the Company for the insured person. Company will pay one Assisted Reproduction Treatment cycle for each policy year. For the purpose of claiming under this beneﬁt, in-patient treatment is not mandatory",
+      "sub_benefits": [
+        "Surrogacy Cover: The company will indemnify the inpatient hospitalization expenses covering post-partum delivery complications for a period of 36 months incurred for the Surrogate mother up to the sub-limits speciﬁed under “Assisted Reproduction Treatment”. The cover will commence from the date of initiation of treatment / procedure. The company will pay lump sum amount in case of “Miscarriage due to Accident” for surrogate mother as speciﬁed under Coverage 23 and waiting period mentioned under this cover is not applicable.",
+        "Oocyte Donor cover: The company will indemnify the inpatient hospitalization expenses for the complications arising out of Assisted Reproductive Treatment Procedures, for the Oocyte donor up to the sub-limits speciﬁed under “Assisted Reproduction Treatment” for a period of 12 months. The cover will commence from the date of initiation of treatment / procedure."
+      ]
+    },
+    {
+      "benefit_name": "Ante-Natal Care (Pregnancy Care)",
+      "description": "Company pays the expenses for Ante-natal care after conﬁrmation of Pregnancy, incurred as an Out-patient up to the limits given below after the waiting period.",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh, this cover is subject to a waiting period of 24 months from the inception of this policy. Where the sum insured is Rs.15 Lakhs and above, this cover is subject to a waiting period of 12 months from the inception of this policy",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "In Utero Fetal Surgery/Repair",
+      "description": "The Company will pay the expenses incurred for In Utero Fetal Surgeries and Procedures mentioned below after the waiting period",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh, this cover is subject to a waiting period of 24 months from the inception of this policy. Where the sum insured is Rs.15 Lakhs and above, this cover is subject to a waiting period of 12 months from the inception of this policy. The above mentioned waiting periods will not apply for treatment related to congenital Internal disease / defects for the Unborn.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Voluntary Sterilization Expenses",
+      "description": "The Company will pay the expenses incurred for Voluntary Sterilization (Tubectomy / Vasectomy), after a waiting period of 24 months from the date of ﬁrst inception of this policy, provided if Insured is a Married Person and his/ her age is 22 years and above.",
+      "conditions": "Expenses incurred for Reversal of Sterilization are not payable.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Miscarriage due to Accident",
+      "description": "The Company will pay the lumpsum amount as per the table given below towards miscarriage arising due to accident subject to a waiting period.",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh, this cover is subject to a waiting period of 24 months from the inception of this policy. Where the sum insured is Rs.15 Lakhs and above, this cover is subject to a waiting period of 12 months from the inception of this policy. Waiting Period is not applicable for Coverage - 19 (a). This beneﬁt is available only once in lifetime",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Delivery Expenses",
+      "description": "Expenses for a Delivery including Delivery by Caesarean section (including pre-natal and post natal expenses) up-to the limits given below is payable",
+      "conditions": "This beneﬁt is available only for a maximum of 2 deliveries in the life time under this policy. Pre-hospitalisation and Post Hospitalization expenses are not applicable for this section. Where the sum insured is Rs.5 Lakh and Rs.10 Lakh, this cover is subject to a waiting period of 24 months from the inception of this policy. Where the sum insured is Rs.15 Lakhs and above, this cover is subject to a waiting period of 12 months from the inception of this policy",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Hospitalization expenses for treatment of New Born Baby",
+      "description": "In-patient hospitalization expenses (Including Congenital Internal and External defects/anomalies) are covered from day 1 subject to a maximum of 25% of the sum insured (including medical and surgical treatment expenses, neonatal and Postnatal surgery/repair). In the subsequent year (on payment of applicable premium for New born): In-patient hospitalization expenses (Including Congenital Internal and External defects/anomalies) are covered up to 100% of the sum insured. Vaccination expenses for the new born baby are payable up to the 12 months from the birth of the new born. Metabolic Screening: Test for New Born is payable once for each new born subject to a limit of Rs.3,500/-. Pediatrician Consultation up to 4 consultations per year are payable up to 12 year of age subject to policy is in force. The Company's liability for each consultation is up to Rs.500/-.",
+      "conditions": "Expenses for treatment of new born baby is covered subject to Admissible delivery claim and At the time of inception of the policy, if the mother has submitted the Scan reports taken during 12th and 20th week of her pregnancy and the same has been accepted by the Company for issuance of the policy. In such case, the new born baby will be covered (Including Congenital Internal and External defects/anomalies) without any waiting period.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Expenses of Medical Consultations as an Outpatient",
+      "description": "Expenses of Medical Consultations as an Outpatient up to the limits mentioned in the table below are payable.",
+      "conditions": "This beneﬁt is available only for female insured person. Unlimited Gynecologist Consultation through Star tele health app is available. Payment of any claim under this section shall not be construed as a waiver of Company's right to repudiate any claim on grounds of non disclosure of material fact or pre-existing disease, for hospitalization expenses under hospitalization provisions of the policy contract",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Preventive Health Check Up",
+      "description": "Expenses incurred towards Preventive Health Check-up are payable up to the limits mentioned in the table below, once for each policy year.",
+      "conditions": "This beneﬁt is available only for female insured person. This beneﬁt is available only for those insured persons who are above 18 years of age. This beneﬁt is available only after a period of 12 months from the date of ﬁrst inception of the policy with the Company. The insured person can avail this beneﬁt only at the network providers of the Company. The insured person has to avail the health check-up within 3 months from the date of policy renewal, failing which the beneﬁt will lapse. The insured person has to avail the health check-up only once during the policy period. The insured person has to avail the health check-up only at the network providers of the Company. The insured person has to avail the health check-up only at the network providers of the Company",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Compassionate Travel",
+      "description": "The Company will pay the expenses incurred towards travel of one immediate family member (Parents, Spouse, Children) from place of residence to the Hospital and back, up to a maximum of Rs.5,000/- per hospitalization, if the Insured Person is hospitalised for more than 3 days and the Insured Person is hospitalised in a city which is more than 150 kms away from the Insured Person's place of residence.",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Second Medical Opinion",
+      "description": "The Company will facilitate the Insured Person to obtain a second medical opinion from a qualiﬁed Medical Practitioner in the Company's network of Medical Practitioners, in respect of a medical condition for which the Insured Person has already obtained a ﬁrst medical opinion.",
+      "conditions": "N/A",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Value Added Services",
+      "description": "The Company will provide the following value added services to the Insured Person",
+      "conditions": "N/A",
+      "sub_benefits": [
+        "Tele-consultation with a Medical Practitioner",
+        "Health and Wellness Programs",
+        "Discounted rates for diagnostic tests and pharmacy purchases"
+      ]
+    },
+    {
+      "benefit_name": "Star Wellness Program",
+      "description": "The Company will provide the Star Wellness Program to the Insured Person",
+      "conditions": "N/A",
+      "sub_benefits": [
+        "Health Risk Assessment",
+        "Personalized Health Coaching",
+        "Wellness Challenges",
+        "Rewards for healthy behavior"
+      ]
+    },
+    {
+      "benefit_name": "Optional Cover - Cancer Care",
+      "description": "The Company will pay the expenses incurred for the treatment of Cancer",
+      "conditions": "N/A",
+      "sub_benefits": []
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "Standard Exclusions",
+      "description": "Ailments / Injuries other than those speciﬁcally covered under this product",
+      "details": "Please refer to policy wording for detailed list of exclusions"
+    },
+    {
+      "category": "Assisted Reproduction Treatment Special Exclusions",
+      "description": "Expenses what so ever incurred by the insured person in connection with or in respect of",
+      "details": "Pre and Post treatment expenses, Sub-fertility services that are deemed to be unproven, experimental or investigational, Services not in accordance with standards of good medical practice and not uniformly recognized and professionally endorsed by the general medical community at the time it is to be provided, Reversal of voluntary sterilization, Treatment undergone for second or subsequent pregnancies except where the child from the ﬁrst delivery/ previous deliveries is/are not alive at the time of treatment, Payment for services rendered to a surrogate, Costs associated with cryopreservation and storage of sperm, eggs and embryos, Selective termination of an embryo, Services done at unrecognized centre, Surgery / procedures that enhances fertility like Tubal Occlusion, Bariatric Surgery, Diagnostic Laparoscopy with Ovarian Drilling and such other similar surgery / procedures"
+    }
+  ],
+  "claim_process": {
+    "intimation": {
+      "timeline": "Not specified",
+      "methods": [],
+      "contact_numbers": [],
+      "email_addresses": []
+    },
+    "documents_required": [],
+    "settlement_timeline": "Not specified",
+    "special_procedures": "Not specified"
+  },
+  "contact_info": {
+    "customer_care": "044- 28288800",
+    "toll_free": "Not specified",
+    "email": "support@starhealth.in",
+    "website": "www.starhealth.in",
+    "address": "Registered Ofﬁce: No.1, New Tank Street, Valluvar Kottam High Road, Nungambakkam, Chennai-600034. Corporate Ofﬁce: No. 148, Acropolis, Dr. Radha Krishnan Salai, Mylapore, Chennai - 600 004.",
+    "grievance_contact": "Not specified"
+  },
+  "waiting_periods": [
+    {
+      "type": "Pre-existing diseases",
+      "duration": "Not specified",
+      "conditions": "As per standard policy terms"
+    },
+    {
+      "type": "Specific diseases/procedures",
+      "duration": "24 months",
+      "conditions": "Bariatric Surgery"
+    },
+    {
+      "type": "Specific diseases/procedures",
+      "duration": "36 months",
+      "conditions": "Assisted Reproduction Treatment"
+    },
+    {
+      "type": "Ante-Natal Care (Pregnancy Care)",
+      "duration": "24 months",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh"
+    },
+    {
+      "type": "Ante-Natal Care (Pregnancy Care)",
+      "duration": "12 months",
+      "conditions": "Where the sum insured is Rs.15 Lakhs and above"
+    },
+    {
+      "type": "In Utero Fetal Surgery/Repair",
+      "duration": "24 months",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh"
+    },
+    {
+      "type": "In Utero Fetal Surgery/Repair",
+      "duration": "12 months",
+      "conditions": "Where the sum insured is Rs.15 Lakhs and above"
+    },
+    {
+      "type": "Voluntary Sterilization Expenses",
+      "duration": "24 months",
+      "conditions": "N/A"
+    },
+    {
+      "type": "Miscarriage due to Accident",
+      "duration": "24 months",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh"
+    },
+    {
+      "type": "Miscarriage due to Accident",
+      "duration": "12 months",
+      "conditions": "Where the sum insured is Rs.15 Lakhs and above"
+    },
+    {
+      "type": "Delivery Expenses",
+      "duration": "24 months",
+      "conditions": "Where the sum insured is Rs.5 Lakh and Rs.10 Lakh"
+    },
+    {
+      "type": "Delivery Expenses",
+      "duration": "12 months",
+      "conditions": "Where the sum insured is Rs.15 Lakhs and above"
+    },
+    {
+      "type": "Preventive Health Check Up",
+      "duration": "12 months",
+      "conditions": "N/A"
+    }
+  ],
+  "sum_insured": "Rs.5,00,000/-, Rs.10,00,000/-, Rs.15,00,000/-, Rs.20,00,000/- , Rs.25,00,000/-, Rs.50,00,000/- and Rs.1,00,00,000/-",
+  "premium_details": "Premium can be paid Quarterly and Half-yearly Premium can also be paid Annual, Biennial and Triennial. For instalment mode of payment, there will be loading as given below: Quarterly: 3%, Half Yearly: 2%. Long term discount: 10% discount on 2 year premium and 11.25% on 2 and 3 year premium.",
+  "source_file": "Star_Women_care_Insurance_Policy_cleaned.txt",
+  "generated_by": "Gemini API",
+  "extraction_date": "1761897965.5968986"
+}

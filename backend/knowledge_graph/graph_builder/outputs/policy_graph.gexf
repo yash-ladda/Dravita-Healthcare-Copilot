@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-10-31">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="relation" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Acko Personal Health Policy" label="Acko Personal Health Policy">
+        <attvalues>
+          <attvalue for="0" value="policy" />
+        </attvalues>
+      </node>
+      <node id="Unknown Provider" label="Unknown Provider">
+        <attvalues>
+          <attvalue for="0" value="provider" />
+        </attvalues>
+      </node>
+      <node id="Sarvah Health Insurance" label="Sarvah Health Insurance">
+        <attvalues>
+          <attvalue for="0" value="policy" />
+        </attvalues>
+      </node>
+      <node id="Acko Health II" label="Acko Health II">
+        <attvalues>
+          <attvalue for="0" value="policy" />
+        </attvalues>
+      </node>
+      <node id="Health Add-ons" label="Health Add-ons">
+        <attvalues>
+          <attvalue for="0" value="policy" />
+        </attvalues>
+      </node>
+      <node id="Star Women Care Insurance Policy" label="Star Women Care Insurance Policy">
+        <attvalues>
+          <attvalue for="0" value="policy" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Acko Personal Health Policy" target="Unknown Provider" id="0">
+        <attvalues>
+          <attvalue for="1" value="provided_by" />
+        </attvalues>
+      </edge>
+      <edge source="Sarvah Health Insurance" target="Unknown Provider" id="1">
+        <attvalues>
+          <attvalue for="1" value="provided_by" />
+        </attvalues>
+      </edge>
+      <edge source="Acko Health II" target="Unknown Provider" id="2">
+        <attvalues>
+          <attvalue for="1" value="provided_by" />
+        </attvalues>
+      </edge>
+      <edge source="Health Add-ons" target="Unknown Provider" id="3">
+        <attvalues>
+          <attvalue for="1" value="provided_by" />
+        </attvalues>
+      </edge>
+      <edge source="Star Women Care Insurance Policy" target="Unknown Provider" id="4">
+        <attvalues>
+          <attvalue for="1" value="provided_by" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
